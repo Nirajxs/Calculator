@@ -1,0 +1,84 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #1f1c2c);
+  background-size:400% 400%;
+  animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+.calculator{
+  width:330px;
+  padding:25px;
+  border-radius:25px;
+  backdrop-filter: blur(25px);
+  background: rgba(255,255,255,0.05);
+  box-shadow: 0 0 40px rgba(0,0,0,0.6);
+}
+
+.display input{
+  width:100%;
+  height:80px;
+  border:none;
+  outline:none;
+  border-radius:20px;
+  padding:20px;
+  font-size:32px;
+  text-align:right;
+  color:#c084fc;
+  background: rgba(255,255,255,0.08);
+  box-shadow: inset 0 0 15px rgba(0,0,0,0.6);
+  margin-bottom:20px;
+}
+
+.buttons{
+  display:grid;
+  grid-template-columns: repeat(4,1fr);
+  gap:15px;
+}
+
+button{
+  height:60px;
+  border:none;
+  border-radius:18px;
+  font-size:18px;
+  cursor:pointer;
+  color:#fff;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  box-shadow:
+    0 0 10px rgba(123, 47, 247, 0.5),
+    inset 0 0 8px rgba(255,255,255,0.1);
+  transition: all 0.25s ease;
+}
+
+button:hover{
+  transform: translateY(-5px) scale(1.05);
+  box-shadow:
+    0 0 20px #a855f7,
+    0 0 40px #7b2ff7;
+}
+
+.operator{
+  background: linear-gradient(145deg,#6d28d9,#9333ea);
+}
+
+.enter{
+  grid-column: span 2;
+  background: linear-gradient(45deg,#7b2ff7,#f107a3);
+  font-weight:bold;
+}
